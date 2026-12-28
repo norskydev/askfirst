@@ -1,0 +1,16 @@
+{
+  "name": "askfirst",
+  "version": "0.1.0",
+  "description": "Rules for what an AI agent may do alone, what needs a person's yes, and what it may never do. With a spending cap and a log. No dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["ai-agent", "guardrails", "human-in-the-loop", "approval", "tools"],
+  "homepage": "https://norsky.dev/services/ai-agent-development",
+  "repository": { "type": "git", "url": "git+https://github.com/norskydev/askfirst.git" },
+  "author": "Aakash Verma (https://norsky.dev)",
+  "license": "MIT"
+}
